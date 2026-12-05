@@ -1,0 +1,16 @@
+{
+  "name": "Kurs Äquator – Klima, Tropen, Oasen, Palmöl",
+  "short_name": "Kurs Äquator",
+  "description": "Lern- und Übungsseite Geographie Klasse 7: Klimadiagramme, Klimazonen, Vegetationszonen der Tropen, Passatkreislauf, Oasen und Palmöl.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf1f2",
+  "theme_color": "#1d2b36",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
